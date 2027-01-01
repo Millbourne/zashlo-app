@@ -1,0 +1,30 @@
+name: Что-то не работает
+description: Сайт не открывается, связь рвётся, окно ведёт себя странно
+body:
+  - type: markdown
+    attributes:
+      value: Это сообщение увидят все. Не вставляй сюда ключ VPN.
+  - type: textarea
+    id: what
+    attributes:
+      label: Что случилось
+      description: Что делал, чего ждал и что вышло
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия Zashlo
+      placeholder: 0.2.2
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Версия Windows
+      placeholder: Windows 11 25H2
+  - type: textarea
+    id: report
+    attributes:
+      label: Отчёт
+      description: «Настройки» → «Отчёт о работе» → «Сохранить». Перетащи файл сюда
